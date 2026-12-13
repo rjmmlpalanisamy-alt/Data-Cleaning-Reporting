@@ -1,0 +1,6 @@
+Name,Age,Salary,Department
+Ravi,22.0,20000.0,IT
+Priya,,30000.0,HR
+Arun,25.0,,IT
+Ravi,22.0,20000.0,IT
+Meena,28.0,40000.0,Sales

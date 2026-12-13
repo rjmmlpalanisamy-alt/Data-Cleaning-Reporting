@@ -1,0 +1,20 @@
+DATA CLEANING REPORT
+====================
+Total Records: 4
+Total Columns: 4
+Duplicate Records: Removed
+Missing Values: Handled
+
+Cleaned Data Summary:
+        Name       Age        Salary Department
+count      4   4.00000      4.000000          4
+unique     4       NaN           NaN          3
+top     Ravi       NaN           NaN         IT
+freq       1       NaN           NaN          2
+mean     NaN  25.00000  30000.000000        NaN
+std      NaN   2.44949   8164.965809        NaN
+min      NaN  22.00000  20000.000000        NaN
+25%      NaN  24.25000  27500.000000        NaN
+50%      NaN  25.00000  30000.000000        NaN
+75%      NaN  25.75000  32500.000000        NaN
+max      NaN  28.00000  40000.000000        NaN
